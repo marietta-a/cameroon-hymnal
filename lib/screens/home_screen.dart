@@ -12,6 +12,7 @@ import 'package:hymnal/screens/game_screen.dart';
 import 'package:hymnal/screens/settings_screen.dart';
 import 'package:hymnal/services/notification_service.dart';
 import 'package:hymnal/widgets/hymn_list_tile.dart';
+import 'package:hymnal/widgets/sabilen_promo_banner.dart';
 import 'package:hymnal/widgets/search_bar.dart';
 import 'package:in_app_update/in_app_update.dart';
 import 'package:provider/provider.dart';
@@ -301,6 +302,7 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       body: Column(
         children: [
+          const SabilenPromoBanner(),
           Expanded(
             child: Consumer<HymnProvider>(
               builder: (context, hymnDataProvider, child) {
@@ -313,7 +315,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
           // _buildAdWidget(),
-          _buildBannerArea(),
+          // _buildBannerArea(),
         ],
       ),
       bottomNavigationBar: _buildBottomNav(),
